@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "email": "soporte@test.com",
+      "password": "123",
+      "role": "support",
+      "name": "Ana Soporte",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "3",
+      "email": "admin@test.com",
+      "password": "123",
+      "role": "admin",
+      "name": "Admin Principal",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "1763684746687",
+      "name": "cliente@test.com",
+      "email": "cliente@test.com",
+      "password": "123",
+      "role": "client",
+      "createdBy": "3",
+      "createdByName": "Admin Principal",
+      "createdAt": "2025-11-21T00:25:46.687Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "d824",
+      "title": "Error 404 al acceder al panel de reportes",
+      "description": "Cada vez que intento entrar a la sección de reportes mensuales, me aparece error 404 página no encontrada. Esto empezó a pasar después de la última actualización. Necesito urgentemente generar los reportes del trimestre.",
+      "clientName": "cliente@test.com",
+      "clientId": "1763684746687",
+      "status": "in_progress",
+      "response": "",
+      "supportId": "2",
+      "supportName": "Ana Soporte",
+      "createdAt": "2025-11-21T16:44:48.607Z"
+    }
+  ]
+}
